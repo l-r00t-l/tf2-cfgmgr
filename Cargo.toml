@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "core",
+    "cli",
+    "gui",
+]
+
+workspace.resolver = "3"
